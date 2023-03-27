@@ -1,1 +1,1 @@
-Welcome to the Politehnica-Socialista wiki!
+[Game Design Doc](https://github.com/EchipaRacheta69/Politehnica-Socialista/wiki/Design-Document)
