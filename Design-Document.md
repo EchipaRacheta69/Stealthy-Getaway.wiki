@@ -8,10 +8,10 @@ The game is targeted towards PC Gamers, and thus it will be released on Steam. T
 
 # Controls and Interaction
 
-# Keyboard
+## Keyboard
 
 The character can be controlled using WASD or the arrow keys.
 
-# Gamepad
+## Gamepad
 
 TODO
