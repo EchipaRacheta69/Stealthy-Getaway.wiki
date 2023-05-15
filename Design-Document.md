@@ -10,6 +10,25 @@ The only platformer that gives the player a sense of urgency and danger at any g
 
 # Gameplay
 
+## First minute
+
+When the user first starts the game, he is directly introduced to an tutorial level where he is presented the basic mechanics of the game. The tutorial level is split intro 3 section.
+
+* First section: The player is taught how to move left and right using A/ D/ Left/ Right keys. After it walks for a few meters in the right direction (the right of the screen) and he enters the second section.
+
+   ___
+  /0_0\
+  \___/
+    |                  Use WASD/ Arrow keys to move.
+ -------
+    |
+    |
+  /   \
+ /     \
+----------------------------------------------------------
+
+* Second section: A tree appears and a key mechanic is introduced. The player
+
 # Platform
 
 The game is targeted towards PC Gamers, and thus it will be released on Steam. The control scheme is adapted for keyboard and gamepad as the game has 2D many platformer elements.
