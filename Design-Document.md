@@ -45,7 +45,7 @@ When the user first starts the game, he is directly introduced to an tutorial le
 ----------------------------------------------------------------------------
 ```
 
-* Third section: An ally soldier appears. The player is taught that allies will start attacking them once they see them. The player is advised to wait for the soldier to go so that he is not noticed. After that
+* Third section: An ally soldier appears. The player is taught that allies will start attacking them once they see them. The player is advised to wait for the soldier to go so that he is not noticed. Once the soldier goes away, the player is free to to get out of the tree.
 
 ```
                      player
@@ -67,7 +67,72 @@ When the user first starts the game, he is directly introduced to an tutorial le
  /     \             ||||
 ------------------------------------------------------------------------------------------
 ```
+* Fourth section: The player gets out of the tree and continues moving to the right of the screen. This time he encounters a soldier, and he cannot hide so he is forced to fight with the soldier that is attacking him. He is taught how to fight using the F key. 
 
+```
+                
+                
+   player                            soldier
+     |                                 |
+     |       use the F key to          |
+     |      attack the soldier         |
+     v        with a knife             v
+                                     
+   ___                                ___          
+  /0_0\                              /0_0\         
+  \___/    /                         \___/         
+    |     |                            |           
+ -------<o>                         -------        
+    |                                  |           
+    |                                  |           
+  /   \                              /   \         
+ /     \                            /     \        
+------------------------------------------------
+```
+* Fifth section: The player encounters a section where the map splits and he has a choice about where to go. He encounters a few of these types of sections, and his goal is to find a helicopter. Once he finds the helicopter, the introductory level is complete, and he is taken to the main menu of the game.
+
+```
+                                                                helicopter
+                                                                    |
+                                                                    |
+                                                                    v
+
+                                                          ---------------------
+                                                                     |
+                                                                     |
+                                                               ______________         /|
+                                                              /   |           \       / |
+                                                              |   |           |---------
+                                                               \______________|
+                                                                  |        |
+                                                             --------------------------
+                                                            /                          \
+                                                           |                            |   <------------- another platform
+                                                          /                             |
+                                                         -------------------------------|
+                                                                    
+                                   ___________________
+   ___                       _____/                    \
+  /0_0\                    /                            ___
+  \___/                   _______________________          \
+    |                                            \           _____          <------- platform (image that is longer)
+ -------                                          -----------
+    |            
+    |            
+  /   \          
+ /     \         
+-------------------------------------------------------------------------------------------------------------------------------
+```
+
+Once the tutorial is complete, the regular UI of the game is presented. If the player doesn't complete the tutorial successfully, the next time he opens the game, he will be presented with the tutorial again. This makes sure that the player knows how to play the game when he enters the first level.
+
+## Gameflow
+
+The player is constantly exploring the map to find the helicopter which he uses to escape. He is trying different paths in the hope that he will reach the destination. There is an in-game timer telling the player how much time he has left to find the helicopter. This makes the player rush to find the destination.
+
+As he travels, a mini-map of the level is being uncovered so he knows where he's been so that he doesn't go through the same sections again.
+
+While he tries to find his way, he encounters soldiers that he must either avoid, or fight. If he avoids them, he might lose valuable time and lose the game. If he chooses to fight them, he might get rid of them quicker, but with the risk associated with dying in the fight.
 
 # Platform
 
