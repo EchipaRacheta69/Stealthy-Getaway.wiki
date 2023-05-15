@@ -12,22 +12,62 @@ The only platformer that gives the player a sense of urgency and danger at any g
 
 ## First minute
 
-When the user first starts the game, he is directly introduced to an tutorial level where he is presented the basic mechanics of the game. The tutorial level is split intro 3 section.
+When the user first starts the game, he is directly introduced to an tutorial level where he is presented the basic mechanics of the game. The tutorial level is split intro 5 sections.
 
 * First section: The player is taught how to move left and right using A/ D/ Left/ Right keys. After it walks for a few meters in the right direction (the right of the screen) and he enters the second section.
-
+```
    ___
   /0_0\
   \___/
-    |                  Use WASD/ Arrow keys to move.
+    |         Use WASD/ Arrow keys to move.
  -------
     |
     |
   /   \
  /     \
 ----------------------------------------------------------
+```
+* Second section: A tree appears and a key mechanic is introduced. The player is shown a message that forces him to jump on the tree. The player cannot proceed any further until he is in the tree.
 
-* Second section: A tree appears and a key mechanic is introduced. The player
+```
+                   ________
+                  /    _   \
+                 /  _       \
+   ___          |      _     |
+  /0_0\          \__      __/      Press W/ Up arrow to climb the tree.
+  \___/             \  _ /
+    |                ||||
+ -------             ||||
+    |                ||||
+    |                |||| 
+  /   \              ||||
+ /     \             ||||
+----------------------------------------------------------------------------
+```
+
+* Third section: An ally soldier appears. The player is taught that allies will start attacking them once they see them. The player is advised to wait for the soldier to go so that he is not noticed. After that
+
+```
+                     player
+                       |
+   soldier             |
+     |                 v
+     |
+     |             ________
+     v            /   ___   \
+                 /   /0_0\   \
+   ___          |    \___/    |
+  /0_0\          \__   |   __/      If soldiers see you, they will start attacking you.
+  \___/             \-----/            Wait for the soldier to go away.
+    |                ||||
+ -------             ||||
+    |                ||||
+    |                |||| 
+  /   \              ||||
+ /     \             ||||
+------------------------------------------------------------------------------------------
+```
+
 
 # Platform
 
