@@ -150,7 +150,21 @@ The main mechanics of the game are:
 
 ## Controls summary
 
+* WASD/ Arrow keys - move
+* WS/ Up Down Arrows - climb trees
+* F - attack soldiers
 
+# Art
+
+## Look & Feel
+
+The game has a cartoonish stylized art style. The colors are dark and gritty, but character designs are exaggerated and the environments are simplified. The important objects in the scene have bold outlines and bright colors to create a strong visual impact and make the game feel more dynamic and action-packed.
+
+Characters use exaggerated designs with larger-than-life proportion. The main character (a spy) has a lean, athletic build with long legs and arms, while the enemies are portrayed as bulky and imposing. 
+
+The environments are stylized, with simplified shapes and forms. There will be multiple types of environments in the game, each with its own unique color palette to create a distinct mood. For example, the levels set in a city environment at night will have a predominantly dark color scheme, with pops of bright neon lights to highlight important objects and areas.
+
+In terms of animations, the movements will be exaggerated  to give the characters a sense of personality and flair. The spy will have acrobatic moves like flips and jumps, while the enemies have slow, lumbering movements that make them seem more menacing.
 
 # Platform
 
