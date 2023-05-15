@@ -134,6 +134,24 @@ As he travels, a mini-map of the level is being uncovered so he knows where he's
 
 While he tries to find his way, he encounters soldiers that he must either avoid, or fight. If he avoids them, he might lose valuable time and lose the game. If he chooses to fight them, he might get rid of them quicker, but with the risk associated with dying in the fight.
 
+## Victory and rewards
+
+Once the player finds the helicopter, the level is complete and he received a number of stars depending on how fast he completed the level relative to the cooldown time of the level.
+
+The stars are used to unlock future levels.
+
+## Mechanics
+
+The main mechanics of the game are:
+
+* Movement - The player is able to move left/ right, jump and climb down trees.
+* Climbing - When he encounters a tree, he can climb it. Once he no longer wishes to stay in the tree, he can climb down.
+* Attacking - The player can use a knife to fight soldiers.
+
+## Controls summary
+
+
+
 # Platform
 
 The game is targeted towards PC Gamers, and thus it will be released on Steam. The control scheme is adapted for keyboard and gamepad as the game has 2D many platformer elements.
