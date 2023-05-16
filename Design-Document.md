@@ -205,6 +205,37 @@ To progress to the next stage, the player will need to obtain at least 2 * numbe
 
 In the upper left corner, the player has the possibility to go back to the main menu, by pressing the back button.
 
+### Game Level
+![](https://github.com/EchipaRacheta69/Spioancele-Ninja/blob/main/Game%20Level.png)
+
+In the upper left corner, the player has the possibility to pause the game by pressing the stop button.
+
+On the right side of the previous button, two bars are displayed, labeled accordingly to the remaining time and life.
+
+In the upper right corner, the player can see a minimap with his current progress and which zones of the map he discovered so far.
+
+### Pause Level
+![](https://github.com/EchipaRacheta69/Spioancele-Ninja/blob/main/Paused.png)
+
+The game will be paused and the player will select one of the options:
+* Resume: the game will be resumed.
+* Options: transition to the Options menu.
+* Quit: the level will be abandoned, transition to the Level Selector menu.
+
+### Victory
+![](https://github.com/EchipaRacheta69/Spioancele-Ninja/blob/main/Victory.png)
+
+If the player will complete the level in a limited time, he will complete the level. Depending on the remaining time, the number of stars will be awarded. The player can select one of the following buttons:
+* Next: transition to the next level.
+* Replay: the player will restart the current level.
+* Quit: transition to the Level Selector menu.
+
+### Lose
+![](https://github.com/EchipaRacheta69/Spioancele-Ninja/blob/main/Ending.png)
+
+TODO
+
+
 # Platform
 
 The game is targeted towards PC Gamers, and thus it will be released on Steam. The control scheme is adapted for keyboard and gamepad as the game has 2D many platformer elements.
