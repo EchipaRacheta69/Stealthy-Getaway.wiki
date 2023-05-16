@@ -203,6 +203,8 @@ Above each level, the number of stars obtained will be shown.
 
 To progress to the next stage, the player will need to obtain at least 2 * number_of_levels stars. An arrow button will be unlocked and the player will be able to make the transition to the next stage.
 
+In the upper left corner, the player has the possibility to go back to the main menu, by pressing the back button.
+
 # Platform
 
 The game is targeted towards PC Gamers, and thus it will be released on Steam. The control scheme is adapted for keyboard and gamepad as the game has 2D many platformer elements.
