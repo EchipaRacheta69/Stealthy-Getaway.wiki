@@ -184,7 +184,24 @@ The soldiers will talk gibberish to give the game a funny and cartoonish vibe. T
 
 ## UI
 
+### Main Menu
+![](https://github.com/EchipaRacheta69/Spioancele-Ninja/blob/main/MainMenu.png)
 
+When the player is starting the game, he will be shown a menu with the following buttons:
+* Play: transition to the Level Selector menu.
+* Options: transition to the Options menu.
+* Quit: exit the game.
+
+### Level Selection
+![](https://github.com/EchipaRacheta69/Spioancele-Ninja/blob/main/LevelSelector.png)
+
+The game is divided into multiple stages. Each stage has a unique theme for the levels: jungle, city, and north pole.
+
+For each stage, the menu will contain a roadmap with the levels labeled with their number. Between the levels, it will be drawn a dotted line which represent the current progress of the player.
+
+Above each level, the number of stars obtained will be shown.
+
+To progress to the next stage, the player will need to obtain at least 2 * number_of_levels stars. An arrow button will be unlocked and the player will be able to make the transition to the next stage.
 
 # Platform
 
