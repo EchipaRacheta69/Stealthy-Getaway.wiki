@@ -339,4 +339,8 @@ There will be 2 main scenes:
 
 To transition between menus, the canvases of the menus will be swapped accordingly.
 
-For each level, there will be a sepapare scene, that 
+For each level, there will be a separate scene, that has to be loaded on top of the Game scene when needed.
+
+To save the number of stars for each level, we'll use a JSON file to store the numbers of stars for each level, and another JSON file for the settings of the game. We chose to use JSON files, as the game is single-player, so we don't really want to be that strict with anti-cheating measures. If he's a cheater, good for him.
+
+We'll use the Steam Cloud Saves to make the JSON files persistent between computers.
