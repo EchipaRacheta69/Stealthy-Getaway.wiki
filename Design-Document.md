@@ -195,7 +195,7 @@ When the player is starting the game, he will be shown a menu with the following
 ### Level Selection
 ![](https://github.com/EchipaRacheta69/Spioancele-Ninja/blob/main/LevelSelector.png)
 
-The game is divided into multiple stages. Each stage has a unique theme for the levels: jungle, city, and north pole.
+The game is divided into multiple stages. Each stage has a unique theme for the levels: jungle, city, and snowy tundra.
 
 For each stage, the menu will contain a roadmap with the levels labeled with their number. Between the levels, it will be drawn a dotted line which represent the current progress of the player.
 
@@ -208,11 +208,11 @@ In the upper left corner, the player has the possibility to go back to the main 
 ### Game Level
 ![](https://github.com/EchipaRacheta69/Spioancele-Ninja/blob/main/Game%20Level.png)
 
-In the upper left corner, the player has the possibility to pause the game by pressing the stop button.
+In the upper left corner, the player has the possibility to pause the game by pressing the pause button.
 
-On the right side of the previous button, two bars are displayed, labeled accordingly to the remaining time and life.
+On the right side of the pause button, two bars are displayed, labeled accordingly to the remaining time and health.
 
-In the upper right corner, the player can see a minimap with his current progress and which zones of the map he discovered so far.
+In the upper right corner, the player can see a mini-map where he can see the sections of the map that he explored. The unexplored sections of the level will appear black on the mini-map.
 
 ### Pause Level
 ![](https://github.com/EchipaRacheta69/Spioancele-Ninja/blob/main/Paused.png)
@@ -220,12 +220,14 @@ In the upper right corner, the player can see a minimap with his current progres
 The game will be paused and the player will select one of the options:
 * Resume: the game will be resumed.
 * Options: transition to the Options menu.
-* Quit: the level will be abandoned, transition to the Level Selector menu.
+* Quit: transition to the Level Selector menu.
 
 ### Victory
 ![](https://github.com/EchipaRacheta69/Spioancele-Ninja/blob/main/Victory.png)
 
-If the player will complete the level in a limited time, he will complete the level. Depending on the remaining time, the number of stars will be awarded. The player can select one of the following buttons:
+Upon completion of the level, the player will be given a number of stars depending on how fast he completed the level. The stars will be shown in this menu. A nice animation where the stars appear one after another should be implemented.
+
+The player can select one of the following buttons:
 * Next: transition to the next level.
 * Replay: the player will restart the current level.
 * Quit: transition to the Level Selector menu.
@@ -233,19 +235,108 @@ If the player will complete the level in a limited time, he will complete the le
 ### Lose
 ![](https://github.com/EchipaRacheta69/Spioancele-Ninja/blob/main/Ending.png)
 
-TODO
+When the game timer expires, or the health drops to 0, the Losing Menu appears. It informs the player that he has lost, and offers him the possibility to start the level again and go back to the Level Selector menu.
 
+In this menu, there is a respawn timer, which automatically respawns the player after 3 seconds. We made this choice so that the player is more likely to continue playing after death, instead of rage quitting the game.
 
-# Platform
+This menu contains the following buttons:
+
+* Respawn: restarts the game.
+* Quit: transition to the Level Selector.
+
+### Options
+![](https://github.com/EchipaRacheta69/Spioancele-Ninja/blob/main/Options.png)
+
+Since the game doesn't rely on advanced rendering techniques, the Options menu is minimal and it only contains 3 sliders which control the volume of the game:
+
+* Master Volume
+* SFX Volume
+* Music Volume
+
+# Game Design
+
+## Story
+
+You're a spy who pretended to fight in a war and now has to go back to his spying agency. For each stage, he must find a helicopter that gets him out of the battlefield. 
+
+When soldiers that were in the same team as him see him, they figure out that he's a spy so they turn against him.
+
+## Level Structure
+
+For each level, there will be multiple paths that the player can take, each with its own challenges and enemies. 
+
+The player must find a helicopter somewhere on the map. He doesn't know the right path, so he must explore the map in order to find it. To assure that the levels can be replayed, each time the game starts, the helicopter will be placed at the end of random predefined path.
+
+Levels will contain predefined sections where soldiers patrol. Near some of these sections, there will be trees where the player can hide from the soldiers.
+
+Each level will have a predefined completion time set by the level designer. If the player completes a level successfully, he will be awarded a star. To get get more stars, the following conditions must be met:
+
+* 2 stars: when the level is complete, the remaining time of the level is above 30% of the total time for that level.
+
+* 3 stars: when the level is complete, the remaining time of the level is above 50% of the total time for that level.
+
+## Progression
+
+There will be multiple stages in the game: jungle, city and snowy tundra. Each stage will have its own unique art style, and props.
+
+For each stage there will be multiple levels that the player has to complete in order to unlock the next stage. To unlock another stage, the player must collect a minimum number of stars in the previous stages.
+
+## World
+
+The trees in the "jungle stage" will be replaced by buildings in the city environment, and snowy trees in the snowy tundra environment.
+
+Each stage described earlier will have it's own unique features.
+
+### Jungle
+
+When up in a jungle tree, the player can grab a vine and drop kick a nearby enemy, avoiding a fight where he may get hurt. For this to work, the soldier must be close to the tree, and the player has to do some timing to eliminate the soldier right.
+
+### City
+
+Here the player can climb above buildings and throw bricks in the soldiers heads.
+
+### Snowy Tundra
+
+There will be frozen lakes which the player can cut holes through so that the soldiers fall through the holes and sink into the frozen water. Of course, the player must make sure that he's not seen by the enemies in order for this to work.
+
+## Enemies
+
+There will be multiple types of soldiers, each with different shooting patterns. When attacked, the player must dodge the bullets of the soldiers, and so, the shooting patterns of the soldiers should be avoidable.
+
+Some examples of shooting patterns that certain types of soldiers may use: 
+
+* Constantly shoot bullets with a pistol in the direction of the player. The delay between the bullets should be long enough so that the player can avoid each individual bullet.
+
+* Shoot multiple fast bullets in a certain fixed direction with a assault rifle, then stop for a few moments while the player can attack the soldier and prepare for the next attack. Before starting to shoot, a dotted line in the direction of the shooting will be shown to the player, so he can prepare for the attack.
+
+* Grenade throwers - a soldier that constantly throws grenades in the direction of the player.
+
+## UX
+
+Bestest of bestest UX.
+
+# Marketing
+
+## Strategy
+
+We will try to grow a Discord community of fans and provide them with weekly updates with the progress of the game. In order to bring people to our community, we'll constantly post videos on Reddit and Twitter. For the people that go viral, people will most likely ask what game that is, which is our opportunity to bring them to our community.
+
+Once we are ready to release a Steam page, we'll make the page and then use our community and new posts on social media to get wishlists for the game. Our target is to get at least 7500 wishlists at the time of launch so we get at least 700 (about 10% the number of wishlists) sales so the game has a bigger chance of being successful on Steam.
+
+# Tech
+
+## Platform choice
 
 The game is targeted towards PC Gamers, and thus it will be released on Steam. The control scheme is adapted for keyboard and gamepad as the game has 2D many platformer elements.
 
-# Controls and Interaction
+## Architecture schematic
 
-## Keyboard
+For this game, we will use Unity with the 2D URP renderer. 
+There will be 2 main scenes:
 
-The character can be controlled using WASD or the arrow keys.
+* Pre Loader - a scene which loads all the persistent data and assets
+* Game scene - the scene where the game happens
 
-## Gamepad
+To transition between menus, the canvases of the menus will be swapped accordingly.
 
-TODO
+For each level, there will be a sepapare scene, that 
