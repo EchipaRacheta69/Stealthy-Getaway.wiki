@@ -12,9 +12,9 @@ The only platformer that gives the player a sense of urgency and danger at any g
 
 ## First minute
 
-When the user first starts the game, he is directly introduced to an tutorial level where he is presented the basic mechanics of the game. The tutorial level is split intro 5 sections.
+When the user first starts the game, he is directly introduced to a tutorial level where he is presented the basic mechanics of the game. The tutorial level is split intro 5 sections.
 
-* First section: The player is taught how to move left and right using A/ D/ Left/ Right keys. After it walks for a few meters in the right direction (the right of the screen) and he enters the second section.
+* First section: The player is taught how to move left and right using A/ D/ Left/ Right keys. After they walk for a few meters in the right direction (the right side of the screen), they enter the second section.
 ```
    ___
   /0_0\
@@ -67,7 +67,7 @@ When the user first starts the game, he is directly introduced to an tutorial le
  /     \             ||||
 ------------------------------------------------------------------------------------------
 ```
-* Fourth section: The player gets out of the tree and continues moving to the right of the screen. This time he encounters a soldier, and he cannot hide so he is forced to fight with the soldier that is attacking him. He is taught how to fight using the F key. 
+* Fourth section: The player gets out of the tree and continues moving to the right of the screen. This time, they encounter a soldier, and cannot hide so they're forced to fight with the soldier that is attacking. The player is taught how to fight using the F key. 
 
 ```
                 
@@ -89,7 +89,7 @@ When the user first starts the game, he is directly introduced to an tutorial le
  /     \                            /     \        
 ------------------------------------------------
 ```
-* Fifth section: The player encounters a section where the map splits and he has a choice about where to go. He encounters a few of these types of sections, and his goal is to find a helicopter. Once he finds the helicopter, the introductory level is complete, and he is taken to the main menu of the game.
+* Fifth section: The player encounters a section where the map splits and has a choice about where to go. They encounter a few of these types of sections, and his goal is to find a helicopter. Once the helicopter is found, the introductory level is complete, and the player is taken to the main menu of the game.
 
 ```
                                                                 helicopter
@@ -124,19 +124,19 @@ When the user first starts the game, he is directly introduced to an tutorial le
 -------------------------------------------------------------------------------------------------------------------------------
 ```
 
-Once the tutorial is complete, the regular UI of the game is presented. If the player doesn't complete the tutorial successfully, the next time he opens the game, he will be presented with the tutorial again. This makes sure that the player knows how to play the game when he enters the first level.
+Once the tutorial is complete, the regular UI of the game is presented. If the player doesn't complete the tutorial successfully, the next time they open the game, they will be presented with the tutorial again. This makes sure that the player knows how to play the game when they enter the first level.
 
 ## Gameflow
 
-The player is constantly exploring the map to find the helicopter which he uses to escape. He is trying different paths in the hope that he will reach the destination. There is an in-game timer telling the player how much time he has left to find the helicopter. This makes the player rush to find the destination.
+The player is constantly exploring the map to find the helicopter which he uses to escape. They are trying different paths in the hope that he will reach the destination. There is an in-game timer telling the player how much time they have left to find the helicopter. This makes the player rush to find the destination.
 
-As he travels, a mini-map of the level is being uncovered so he knows where he's been so that he doesn't go through the same sections again.
+As they travel, a mini-map of the level is being uncovered so they know where they've been so that they don't go through the same sections again.
 
-While he tries to find his way, he encounters soldiers that he must either avoid, or fight. If he avoids them, he might lose valuable time and lose the game. If he chooses to fight them, he might get rid of them quicker, but with the risk associated with dying in the fight.
+While the player tries to find his way, the main character encounters soldiers that he must either avoid, or fight. If the player chooses to avoid them, they might lose valuable time and lose the game. If they choose to fight them, they might get rid of them quicker, but with the risk associated with dying in the fight.
 
 ## Victory and rewards
 
-Once the player finds the helicopter, the level is complete and he received a number of stars depending on how fast he completed the level relative to the cooldown time of the level.
+Once the player finds the helicopter, the level is complete and they receive a number of stars depending on how fast they completed the level relative to the cooldown time of the level.
 
 The stars are used to unlock future levels.
 
@@ -144,9 +144,9 @@ The stars are used to unlock future levels.
 
 The main mechanics of the game are:
 
-* Movement - The player is able to move left/ right, jump and climb down trees.
-* Climbing - When he encounters a tree, he can climb it. Once he no longer wishes to stay in the tree, he can climb down.
-* Attacking - The player can use a knife to fight soldiers.
+* Movement - The main character is able to move left/ right, jump and climb down trees.
+* Climbing - When the main character encounters a tree, he can climb it. Once he no longer wishes to stay in the tree, he can climb down.
+* Attacking - The main character can use a knife to fight soldiers.
 
 ## Controls summary
 
@@ -187,7 +187,7 @@ The soldiers will talk gibberish to give the game a funny and cartoonish vibe. T
 ### Main Menu
 ![](https://github.com/EchipaRacheta69/Spioancele-Ninja/blob/main/MainMenu.png)
 
-When the player is starting the game, he will be shown a menu with the following buttons:
+When the player starts the game, they'll be shown a menu with the following buttons:
 * Play: transition to the Level Selector menu.
 * Options: transition to the Options menu.
 * Quit: exit the game.
@@ -225,7 +225,7 @@ The game will be paused and the player will select one of the options:
 ### Victory
 ![](https://github.com/EchipaRacheta69/Spioancele-Ninja/blob/main/Victory.png)
 
-Upon completion of the level, the player will be given a number of stars depending on how fast he completed the level. The stars will be shown in this menu. A nice animation where the stars appear one after another should be implemented.
+Upon completing the level, the player will be given a number of stars depending on how fast he completed the level. The stars will be shown in this menu. A nice animation where the stars appear one after another should be implemented.
 
 The player can select one of the following buttons:
 * Next: transition to the next level.
@@ -235,7 +235,7 @@ The player can select one of the following buttons:
 ### Lose
 ![](https://github.com/EchipaRacheta69/Spioancele-Ninja/blob/main/Ending.png)
 
-When the game timer expires, or the health drops to 0, the Losing Menu appears. It informs the player that he has lost, and offers him the possibility to start the level again and go back to the Level Selector menu.
+When the game timer expires, or the health drops to 0, the Losing Menu appears. It informs the player that he has lost, and offers them the possibility to start the level again and go back to the Level Selector menu.
 
 In this menu, there is a respawn timer, which automatically respawns the player after 3 seconds. We made this choice so that the player is more likely to continue playing after death, instead of rage quitting the game.
 
@@ -257,7 +257,7 @@ Since the game doesn't rely on advanced rendering techniques, the Options menu i
 
 ## Story
 
-You're a spy who pretended to fight in a war and now has to go back to his spying agency. For each stage, he must find a helicopter that gets him out of the battlefield. 
+The main character is a spy who pretended to fight in a war and now has to go back to his spying agency. For each stage, he must find a helicopter that gets him out of the battlefield. 
 
 When soldiers that were in the same team as him see him, they figure out that he's a spy so they turn against him.
 
@@ -265,11 +265,11 @@ When soldiers that were in the same team as him see him, they figure out that he
 
 For each level, there will be multiple paths that the player can take, each with its own challenges and enemies. 
 
-The player must find a helicopter somewhere on the map. He doesn't know the right path, so he must explore the map in order to find it. To assure that the levels can be replayed, each time the game starts, the helicopter will be placed at the end of random predefined path.
+The player must find a helicopter somewhere on the map. They don't know the right path, so they must explore the map in order to find it. To assure that the levels can be replayed, each time the game starts, the helicopter will be placed at the end of random predefined path.
 
-Levels will contain predefined sections where soldiers patrol. Near some of these sections, there will be trees where the player can hide from the soldiers.
+Levels will contain predefined sections where soldiers patrol. Near some of these sections, there will be trees where the main character can hide from the soldiers.
 
-Each level will have a predefined completion time set by the level designer. If the player completes a level successfully, he will be awarded a star. To get get more stars, the following conditions must be met:
+Each level will have a predefined completion time set by the level designer. If the player completes a level successfully, they will be awarded a star. To get get more stars, the following conditions must be met:
 
 * 2 stars: when the level is complete, the remaining time of the level is above 30% of the total time for that level.
 
@@ -289,25 +289,25 @@ Each stage described earlier will have it's own unique features.
 
 ### Jungle
 
-When up in a jungle tree, the player can grab a vine and drop kick a nearby enemy, avoiding a fight where he may get hurt. For this to work, the soldier must be close to the tree, and the player has to do some timing to eliminate the soldier right.
+When up in a jungle tree, the main character can grab a vine and drop kick a nearby enemy, avoiding a fight where he may get hurt. For this to work, the soldier must be close to the tree, and the player has to do some timing to eliminate the soldier right.
 
 ### City
 
-Here the player can climb above buildings and throw bricks in the soldiers heads.
+Here the main character can climb above buildings and throw bricks in the soldiers heads.
 
 ### Snowy Tundra
 
-There will be frozen lakes which the player can cut holes through so that the soldiers fall through the holes and sink into the frozen water. Of course, the player must make sure that he's not seen by the enemies in order for this to work.
+There will be frozen lakes which the player can cut holes through so that the soldiers fall through the holes and sink into the frozen water. Of course, the main character must make sure that he's not seen by the enemies in order for this to work.
 
 ## Enemies
 
-There will be multiple types of soldiers, each with different shooting patterns. When attacked, the player must dodge the bullets of the soldiers, and so, the shooting patterns of the soldiers should be avoidable.
+There will be multiple types of soldiers, each with different shooting patterns. When attacked, the main character must dodge the bullets of the soldiers, and so, the shooting patterns of the soldiers should be avoidable.
 
 Some examples of shooting patterns that certain types of soldiers may use: 
 
 * Constantly shoot bullets with a pistol in the direction of the player. The delay between the bullets should be long enough so that the player can avoid each individual bullet.
 
-* Shoot multiple fast bullets in a certain fixed direction with a assault rifle, then stop for a few moments while the player can attack the soldier and prepare for the next attack. Before starting to shoot, a dotted line in the direction of the shooting will be shown to the player, so he can prepare for the attack.
+* Shoot multiple fast bullets in a certain fixed direction with a assault rifle, then stop for a few moments while the player can attack the soldier and prepare for the next attack. Before starting to shoot, a dotted line in the direction of the shooting will be shown to the player, so they can prepare for the attack.
 
 * Grenade throwers - a soldier that constantly throws grenades in the direction of the player.
 
