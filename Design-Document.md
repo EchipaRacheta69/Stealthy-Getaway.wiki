@@ -1,9 +1,5 @@
 # High Concept
 
-## Idea
-
-You've completed your mission as a spy and now you have to get out of the jungle. The troops are suspecting you, so your time is limited. Choose between hiding in the bushes or killing the soldiers, jump over trees, find the right path and leave the jungle war as soon as possible. The pilot is waiting for you.
-
 ## Description
 
 A 2D platformer with level design similar to Sonic where the player is rushed to find the end of the level as fast as they can. It's a game about searching for the end of the levels, making decisions and fighting when necessary.
@@ -11,6 +7,10 @@ A 2D platformer with level design similar to Sonic where the player is rushed to
 ## USP
 
 The only platformer that gives the player a sense of urgency and danger at any given time.
+
+## Idea
+
+You've completed your mission as a spy and now you have to get out of the jungle. The troops are suspecting you, so your time is limited. Choose between hiding in the bushes or killing the soldiers, jump over trees, find the right path and leave the jungle war as soon as possible. The pilot is waiting for you.
 
 # Gameplay
 
